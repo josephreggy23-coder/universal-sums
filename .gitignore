@@ -1,0 +1,4 @@
+.lake/
+*.exe
+*.obj
+__pycache__/
