@@ -1,3 +1,6 @@
+<!-- umbrella-banner -->
+<p align="center"><img src=".github/banner.png" alt="Universal Sums: verify track" width="100%"></p>
+
 # Sun's 12,082 universal sums checked below 10^8
 
 Exhaustive check of all 12,082 tuples with no exception. One program, not independently repeated, not formalized in Lean. Evidence, not a proof.
